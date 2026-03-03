@@ -1,0 +1,71 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #4d0707;
+    color: #fff;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #4d0707;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Menu */
+nav {
+    background-color: #1c1c1c;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Cards dos filmes */
+article {
+    background-color: #1c1c1c;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+article h2 {
+    color: #ff0000;
+    margin-bottom: 10px;
+}
+
+/* Imagens */
+article img {
+    width: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Rodapé */
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
